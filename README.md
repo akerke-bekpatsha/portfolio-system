@@ -1,7 +1,7 @@
 # Assignment 2: Personal Portfolio Management System (Express.js)
 
-**Name:** Akerke [Surname]
-**Group:** [Group]
+**Name:** Akerke Bekpatsha
+**Group:** SE-2508
 
 ## Objective
 
